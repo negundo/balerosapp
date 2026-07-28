@@ -5,16 +5,16 @@ export default function MockingbirdPage() {
         {/* Header */}
         <header className="border-b border-amber-200 pb-6">
           <h1 className="text-4xl sm:text-5xl font-serif font-bold text-stone-900 tracking-tight">
-            To Kill a Mockingbird
+            To Kill a Fuckingbird
           </h1>
           <p className="mt-2 text-lg italic text-amber-800 font-serif">
-            By Harper Lee — Published in 1960
+            By Fucker Lee — Published in 2016
           </p>
         </header>
 
         {/* Famous Quote */}
         <blockquote className="bg-amber-100/60 border-l-4 border-amber-600 p-4 rounded-r-md text-stone-700 italic font-serif">
-          &ldquo;You never really understand a person until you consider things from his point of view... until you climb into his skin and walk around in it.&rdquo;
+          &ldquo;Gitangag sa iro ang panty nga gihubo sa ilalim sa tulay sa tulay.&rdquo;
         </blockquote>
 
         {/* Synopsis Section */}
@@ -23,9 +23,9 @@ export default function MockingbirdPage() {
             Overview
           </h2>
           <p>
-            Set in the fictional town of Maycomb, Alabama, during the Great Depression, 
-            the story is told through the eyes of young Jean Louise &ldquo;Scout&rdquo; Finch. 
-            Her father, Atticus Finch, is a lawyer appointed to defend Tom Robinson, a Black man 
+            Set in the fictional town of Sta Rita, Olongapo, during the Great Depression, 
+            the story is told through the eyes of young Kim &ldquo;The Silencer&rdquo; Abrigo. 
+            His father, Emmanuel Dapidran Pacquiao, is a boxer appointed to defend his Welterweight Champion, a Black man 
             falsely accused of a serious crime.
           </p>
           <p>
