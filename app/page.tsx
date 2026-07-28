@@ -51,6 +51,7 @@ export default function MockingbirdPage() {
             <li className="bg-white p-4 rounded-lg shadow-sm border border-stone-200">
               <h3 className="font-bold text-stone-900 mb-1">Justice</h3>
               <p className="text-sm text-stone-600">Standing up for moral rightness even when defeat is inevitable.</p>
+              {process.env.test}
             </li>
           </ul>
         </section>
